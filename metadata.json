@@ -1,0 +1,7 @@
+{
+  "name": "Pepsi Romania Era Journey",
+  "description": "Travel through time with Pepsi! Choose an era, take a photo, and see yourself transformed into a Romanian from that decade with an AI-generated portrait.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
